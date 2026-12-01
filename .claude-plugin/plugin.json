@@ -1,0 +1,8 @@
+{
+  "name": "manometre-tokens",
+  "version": "0.5.0",
+  "description": "Manomètre des tokens économisés par RTK, redessiné après chaque commande",
+  "author": { "name": "Cabinet ViZé" },
+  "license": "MIT",
+  "types": "./types/index.d.ts"
+}

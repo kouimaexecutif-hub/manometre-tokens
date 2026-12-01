@@ -1,0 +1,12 @@
+{
+  "name": "cabinet-vize",
+  "owner": { "name": "Cabinet ViZé" },
+  "description": "Plug-ins Claude Code du Cabinet ViZé",
+  "plugins": [
+    {
+      "name": "manometre-tokens",
+      "source": "./",
+      "description": "Manomètre des tokens économisés par RTK et du quota du compte, à côté de la conversation"
+    }
+  ]
+}
